@@ -6,7 +6,8 @@ description: >
   assembled page, and reports what couldn't be mapped.
   Use when the user says: "build this page from the Figma frame", "turn this comp into an EW page",
   "import the homepage design from Figma", "which of these Figma components exist on the site".
-  Out of scope: editing an existing page → design-contract-edit-page; checking a page → design-contract-check-page.
+  Out of scope: editing an existing page → design-contract-edit-page; checking a page → design-contract-check-page;
+  a picture of a design (JPEG, PNG, PDF) → design-contract-review-comp.
 metadata:
   version: "0.1.0"
   lifecycle: experimental
@@ -37,6 +38,7 @@ can't be mapped, report it; never approximate it with a different block.
 ## When NOT to use
 - Changing a page that already exists → `design-contract-edit-page`.
 - "Is this page OK?" → `design-contract-check-page`.
+- A JPEG, PNG or PDF of the design, not the Figma frame → `design-contract-review-comp`.
 
 ## Workflow
 1. **Read the frame** with the Figma tools. Keep `componentKey` and `componentProperties` on every

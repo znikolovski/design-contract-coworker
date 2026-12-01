@@ -6,7 +6,7 @@ description: >
   Use when the user says: "check /community against the design system", "is this page ready to publish",
   "what's wrong with this page's design", "why is publishing blocked", "audit the blocks on /adventures".
   Out of scope: making or proposing changes → use design-contract-edit-page; building a page from a Figma
-  comp → design-contract-figma-to-page; what a block or rule is, or how a component is used across the
+  comp → design-contract-figma-to-page; a picture of a design → design-contract-review-comp; what a block or rule is, or how a component is used across the
   site → design-contract-explain.
 metadata:
   version: "0.1.0"

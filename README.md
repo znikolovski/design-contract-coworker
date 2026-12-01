@@ -17,6 +17,7 @@ no reason to validate before it edits, and it would read a `warn` the same way a
 | `design-contract-edit-page` | "Add four more cards", "make this section dark". Dry-runs every edit; refuses `prevent`; asks before `warn`; offers alternatives | `ds_validate`, `ds_describe` | Only through Coworker's content tools, after the author confirms |
 | `design-contract-figma-to-page` | "Build this page from the Figma frame". Maps instances by component key, validates, reports designed-not-built | `ds_resolve`, `ds_validate` | Creates a draft on confirmation |
 | `design-contract-placement` | Author selects a block: "Can a teaser go above or below this?", "Can a card go in here?", "Where can the hero go?" Gives above, below and within, with the rule and its rationale | `ds_placements` | No: the author places it in EW, or asks the edit skill |
+| `design-contract-review-comp` | "Check this mockup against the design system", "review the agency PDF". Reads a JPEG, PNG or PDF into the system's blocks and variants, then reports rule findings, off-system elements and designed-not-built blocks. Alt text, heading levels and config values are listed as not checked | `ds_describe`, `ds_validate` (`observedFrom: "image"`) | No |
 | `design-contract-explain` | "What variants does the hero have?", "Why only one hero?", "How is Tabs used?" | `ds_describe`, `ds_usage` | No |
 | `design-contract-migrate` | "What broke after the library update?" Plans the migration batch | `ds_migrate` | No |
 
@@ -33,7 +34,7 @@ Coworker should list six tools: `ds_describe`, `ds_validate`, `ds_placements`, `
 
 ## 2. Add the skills, with either route
 
-**A. As a marketplace** (all six skills; updates arrive from git). Customizations → Marketplaces →
+**A. As a marketplace** (all seven skills; updates arrive from git). Customizations → Marketplaces →
 **Add marketplace**:
 - **GitHub repository:** `znikolovski/design-contract-coworker`
 - **Branch:** `main`
