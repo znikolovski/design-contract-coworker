@@ -1,0 +1,8 @@
+{
+  "name": "design-contract",
+  "description": "Check, edit and build EW pages within the Figma design system; explain its blocks, rules and live usage; plan migrations. Needs the Design Contract MCP server connected.",
+  "version": "0.2.0",
+  "author": {
+    "name": "Design Contract"
+  }
+}

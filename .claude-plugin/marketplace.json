@@ -1,0 +1,21 @@
+{
+  "name": "design-contract",
+  "metadata": {
+    "description": "Design Contract: work in Experience Workspace inside the site's Figma design system",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "design-contract",
+      "source": "./plugins/design-contract",
+      "description": "Check, edit and build EW pages within the Figma design system; explain its blocks, rules and live usage; plan migrations. Needs the Design Contract MCP server connected.",
+      "version": "0.2.0",
+      "author": {
+        "name": "Design Contract"
+      },
+      "deferred_skills": [
+        "design-contract-migrate"
+      ]
+    }
+  ]
+}
